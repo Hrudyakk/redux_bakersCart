@@ -1,0 +1,10 @@
+.buttonStyle {
+  background-color: rgb(111 83 18);
+  color: white;
+  border: none;
+}
+.buttonStyle:hover {
+  cursor: pointer;
+  background-color: black;
+  transition: all ease-in 1s;
+}
